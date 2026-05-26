@@ -51,9 +51,9 @@
   },
   "devDependencies": {
     "@nestjs/common": "^10.0.0",
-    "@nestjs/core": "^10.0.0",
-    "@nestjs/graphql": "^12.0.0",
-    "@nestjs/testing": "^10.0.0",
+    "@nestjs/core": "^11.1.19",
+    "@nestjs/graphql": "^13.4.0",
+    "@nestjs/testing": "^11.1.19",
     "@sentry/nestjs": "^8.0.0",
     "@types/jest": "^29.0.0",
     "@types/node": "^20.0.0",
